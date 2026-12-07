@@ -12,7 +12,7 @@ jobs:
       - name: Unpack
         run: |
           mkdir work
-          unzip -q PrimeNeLegit.zip -d work
+          unzip -q PrimeNeLegit-bar.zip -d work
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -26,4 +26,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: PrimeNeLegit
-          path: work/build/libs/PrimeNeLegit.jar
+          path: work/build/libs/PrimeNeLegit-bar.jar
